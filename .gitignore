@@ -42,4 +42,8 @@ lerna-debug.log*
 # Database
 *.sqlite
 *.sqlite3
-data.sqlite
+*.db
+
+# Build info
+*.tsbuildinfo
+
